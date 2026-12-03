@@ -1,0 +1,8 @@
+# Tous les robots sont les bienvenus, y compris les assistants IA.
+User-agent: *
+Allow: /
+Disallow: /activation-formulaire.html
+Disallow: /project/
+Disallow: /chats/
+
+Sitemap: https://mediationetdialogue.com/sitemap.xml

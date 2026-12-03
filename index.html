@@ -531,6 +531,17 @@ class Component extends DCLogic {
     };
     window.addEventListener('scroll', this.__onScroll, { passive: true });
     this.__onScroll();
+    // Arriving with an anchor (e.g. /#contact from a blog article): the page is
+    // rendered by script, so the browser's own jump happens before the section
+    // exists. Jump again now that it does.
+    if (window.location.hash.length > 1) {
+      const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+      if (target) {
+        const jump = () => { try { target.scrollIntoView({ behavior: 'instant', block: 'start' }); } catch (e) { target.scrollIntoView(); } };
+        requestAnimationFrame(jump);
+        window.addEventListener('load', jump, { once: true });
+      }
+    }
   }
 
   componentWillUnmount() {
