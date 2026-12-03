@@ -459,6 +459,10 @@ const STRINGS = {
 // to this address; once the link in it is clicked, every later message is
 // delivered normally.
 const CONTACT_EMAIL = 'nyounae@yahoo.com';
+// A copy of every enquiry also goes here. Yahoo can hold FormSubmit's mail in
+// a queue for hours, so this second address gives a fast, reliable path and
+// lets the two arrival times be compared.
+const COPY_EMAIL = 'jirel.kuenen@gmail.com';
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + CONTACT_EMAIL;
 
 const LANGS = ['fr', 'en', 'de', 'ru'];
@@ -567,6 +571,7 @@ class Component extends DCLogic {
           message: message.trim(),
           _subject: tt.formSubject,
           _replyto: email.trim(),
+          _cc: COPY_EMAIL,
           _template: 'table',
           _captcha: 'false',
         }),
