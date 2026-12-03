@@ -22,6 +22,8 @@ img { max-width: 100%; }
 .nav-links a.is-active { color: var(--ink); font-weight: 700; border-bottom-color: var(--green); }
 .nav-links a.nav-cta { border: 1.5px solid #c4d1c0; padding: 10px 20px; border-radius: 8px; color: #3c4d3e; }
 .nav-links a.nav-cta:hover { background: var(--green); border-color: var(--green); color: #fff; }
+.nav-links a.lang-link { font-weight: 600; font-size: 13px; letter-spacing: 0.03em; color: #6c7a6c; border: 1.5px solid var(--line-strong); border-radius: 8px; padding: 8px 11px; background: #fff; }
+.nav-links a.lang-link:hover { color: var(--green); border-color: var(--green); }
 
 /* layout */
 .wrap { max-width: 800px; margin: 0 auto; padding: 0 40px; }
@@ -75,6 +77,7 @@ tr:last-child td, tr:last-child th { border-bottom: none; }
 /* FAQ, sources, CTA, author */
 .faq h3 { margin-top: 28px; }
 .sources { font-size: 15px; color: var(--muted); }
+.article .sources-note { font-size: 14.5px; color: var(--soft); font-style: italic; margin: 0 0 12px; }
 .sources li { margin: 6px 0; word-break: break-word; }
 .disclaimer { font-size: 14px; color: var(--soft); border-top: 1px solid var(--line); padding-top: 18px; margin-top: 36px; }
 .cta { background: var(--green); color: #fff; border-radius: 18px; padding: 38px 40px; margin: 48px 0 0; }

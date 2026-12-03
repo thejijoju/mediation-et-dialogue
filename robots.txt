@@ -1,4 +1,5 @@
 # Tous les robots sont les bienvenus, y compris les assistants IA.
+# All crawlers are welcome, including AI assistants.
 User-agent: *
 Allow: /
 Disallow: /activation-formulaire.html

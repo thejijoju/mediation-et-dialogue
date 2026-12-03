@@ -1,0 +1,38 @@
+{
+  "site": "https://mediationetdialogue.com",
+  "name": "Médiation & Dialogue",
+  "alternateName": "Mediation & Dialogue",
+  "founder": "Sylvie Kuenen",
+  "telephone": "+33644977252",
+  "address": {
+    "streetAddress": "16 Grand' Rue",
+    "postalCode": "01210",
+    "addressLocality": "Ferney-Voltaire",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "addressCountry": "FR"
+  },
+  "areaServed": ["Pays de Gex", "Ferney-Voltaire", "Gex", "Saint-Genis-Pouilly", "Divonne-les-Bains", "Prévessin-Moëns", "Thoiry", "Ain", "Genève", "Canton de Genève"],
+  "languages": ["fr", "en", "de", "ru"],
+  "description": {
+    "fr": "Cabinet de médiation à Ferney-Voltaire (Pays de Gex), aux portes de Genève : médiation familiale, séparation et divorce, médiation de couple, conflits de voisinage, conflits au travail et litiges entre entreprises. En personne et en ligne, en français, anglais, allemand et russe.",
+    "en": "Mediation practice in Ferney-Voltaire (Pays de Gex, France), minutes from Geneva: family mediation, separation and divorce, couples mediation, neighbour disputes, workplace conflicts and business disputes. In person and online, in English, French, German and Russian."
+  },
+  "home": {
+    "fr": {
+      "url": "/",
+      "title": "Médiation à Ferney-Voltaire et Genève | Médiation & Dialogue",
+      "description": "Médiation à Ferney-Voltaire, aux portes de Genève : famille, divorce, couple, voisinage, travail. En personne ou en ligne. Français, anglais, allemand, russe.",
+      "locale": "fr_FR",
+      "catalog": "Services de médiation",
+      "noscript": "Ce formulaire nécessite JavaScript. Vous pouvez aussi appeler le 06 44 97 72 52."
+    },
+    "en": {
+      "url": "/en/",
+      "title": "Mediation in Ferney-Voltaire, near Geneva | Mediation & Dialogue",
+      "description": "Mediation in Ferney-Voltaire, minutes from Geneva: family, divorce, couples, neighbour and workplace disputes. In English, French, German or Russian.",
+      "locale": "en_GB",
+      "catalog": "Mediation services",
+      "noscript": "This form needs JavaScript. You can also call +33 6 44 97 72 52."
+    }
+  }
+}
